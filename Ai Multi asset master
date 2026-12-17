@@ -1,22 +1,53 @@
- {
-  "name": "AI Multi Asset Master",
-  "short_name": "AI Multi Asset",
-  "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
-  "background_color": "#0b0f17",
-  "theme_color": "#0b0f17",
-  "icons": [
-    {
-      "src": "icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png"
-    },
-    {
-      "src": "icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png"
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Multi Asset Master</title>
+  <meta name="application-name" content="AI Multi Asset Master" />
+  <meta name="apple-mobile-web-app-title" content="AI Multi Asset" />
+  <meta name="theme-color" content="#0b0f17" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0b0f17;
+      color: #f3f4f6;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
     }
-  ]
-}
-
+    .card {
+      width: 100%;
+      max-width: 480px;
+      background: #131a26;
+      border: 1px solid #243044;
+      border-radius: 16px;
+      padding: 24px;
+    }
+    h1 { font-size: 1.4rem; margin-bottom: 8px; color: #fbbf24; }
+    p { font-size: 0.95rem; color: #cbd5e1; line-height: 1.5; }
+    .badge {
+      display: inline-block;
+      margin-top: 14px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.15);
+      color: #34d399;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>AI Multi Asset Master</h1>
+    <p>GitHub Pages root deployment active. Add your dashboard sections here and keep relative paths (./) for assets.</p>
+    <span class="badge">Live &amp; Ready</span>
+  </main>
+</body>
+</html>
